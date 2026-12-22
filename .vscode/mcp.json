@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "resume-builder": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/resume-builder-mcp",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "RESUME_BUILDER_OUTPUT_DIR": "${workspaceFolder}/output/resumes",
+        "RESUME_BUILDER_MAX_RETRIES": "3",
+        "RESUME_BUILDER_HTTP_TIMEOUT": "10",
+        "RESUME_BUILDER_BLOCKED_DOMAINS": ""
+      }
+    }
+  }
+}

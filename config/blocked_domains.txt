@@ -1,0 +1,11 @@
+# Domains the web_search tool must never crawl.
+# One domain per line; '#' starts a comment. A domain also blocks all of its subdomains
+# (e.g. "linkedin.com" blocks "www.linkedin.com"). More can be added at runtime via the
+# RESUME_BUILDER_BLOCKED_DOMAINS env var (comma-separated). Changes apply without restart.
+
+# Terms of service forbid scraping and/or content requires login.
+linkedin.com
+facebook.com
+instagram.com
+x.com
+twitter.com
